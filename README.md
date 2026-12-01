@@ -60,6 +60,14 @@
 
 **Все 14 тест-кейсов — PASSED.**
 
+
+## 📱 Ручные тест-кейсы (мобильные)
+
+20 тест-кейсов для Wildberries (Android): [`tests/manual_mobile_test_cases.md`](tests/manual_mobile_test_cases.md)
+- Запуск, вход, поиск, фильтры, карточка, корзина, заказ
+- Свайпы, повороты, прерывания, сеть, permissions, клавиатура, уведомления
+
+
 ## 📁 Структура проекта
 ```
 graduate_work/
